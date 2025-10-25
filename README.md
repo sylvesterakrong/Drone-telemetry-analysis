@@ -199,3 +199,4 @@ This project blends:
 **Sylvester Akrong**  
 📍 Drone AI & Data Science Enthusiast  
 🎯 Focus: UAV autonomy, machine learning, and sensor analytics  
+♱❤️‍🔥 Jeremiah 29:11
