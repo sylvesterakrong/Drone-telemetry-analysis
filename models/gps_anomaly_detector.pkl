@@ -1,0 +1,33 @@
+import pandas as pd
+import numpy as np
+from sklearn.preprocessing import StandardScaler
+from sklearn.ensemble import IsolationForest
+import joblib
+
+# Load your data
+df = pd.read_csv('data/engineered_features_labels.csv')
+
+# Select and clean features
+feature_cols = ['latitude', 'longitude', 'altitude', 'imu_acc_x', 'imu_gyro_x']
+features = df[feature_cols].copy()
+
+# Handle missing values (impute with mean, or use other strategy)
+features = features.fillna(features.mean())
+
+# Feature scaling
+scaler = StandardScaler()
+features_scaled = scaler.fit_transform(features)
+
+# Train Isolation Forest
+model = IsolationForest(contamination=0.01, random_state=42)
+df['anomaly'] = model.fit_predict(features_scaled)
+
+# Save model and scaler for future use
+joblib.dump(model, 'models/gps_anomaly_detector.pkl')
+joblib.dump(scaler, 'models/gps_feature_scaler.pkl')
+
+# To use later:
+# model = joblib.load('models/gps_anomaly_detector.pkl')
+# scaler = joblib.load('models/gps_feature_scaler.pkl')
+# features_scaled = scaler.transform(new_features)
+# anomalies = model.predict(features_scaled)
