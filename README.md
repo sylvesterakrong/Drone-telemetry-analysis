@@ -1,6 +1,6 @@
 # 🛰️ UAV Telemetry Anomaly Detection & Flight Visualization
 
-A Python-based project for analyzing and visualizing drone telemetry data (GPS, IMU, wind, battery, etc.), detecting anomalies using machine learning, and replaying flight paths interactively in 3D using a data set from Kaggle ([UAV Autonomous Navigation Dataset](https://www.kaggle.com/datasets/ziya07/uav-autonomous-navigation-dataset?utm_source=chatgpt.com)).
+A Python-based project for analyzing and visualizing drone telemetry data (GPS, IMU, wind, battery, etc.), detecting anomalies using machine learning, and replaying flight paths interactively in 3D. The data set used was from Kaggle ([UAV Autonomous Navigation Dataset](https://www.kaggle.com/datasets/ziya07/uav-autonomous-navigation-dataset?utm_source=chatgpt.com)).
 
 ---
 
