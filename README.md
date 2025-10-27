@@ -17,6 +17,8 @@ This project demonstrates how to:
 
 The system can be adapted for real drone data (e.g., PX4, ArduPilot, or custom telemetry logs) and is ideal for research or prototyping drone monitoring systems.
 
+More information can be found here [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/sylvesterakrong/Drone-telemetry-analysis)
+
 ---
 
 ## 🧠 Features
